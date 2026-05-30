@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+demo_output/
+matlab_simulation_results.csv
+matlab_simulation_results_header.txt
+matlab_simulation_features.png
+alpha_*.png
+beta_*.png
+moire_*.png
+uncertainty_monte_carlo_summary.csv
+
