@@ -1,5 +1,7 @@
 # Results Included in This Package
 
+Archived release DOI: https://doi.org/10.5281/zenodo.20459040
+
 ## Simulation Result Tables
 
 The source simulation tables are:

@@ -6,6 +6,8 @@ Supplementary code and representative result tables for:
 
 This package contains the custom simulation and image-processing algorithms used for the Moire-fringe based tilt measurement workflow described in the manuscript.
 
+Archived release DOI: https://doi.org/10.5281/zenodo.20459040
+
 ## Package Contents
 
 - `matlab/`: MATLAB implementation of grating simulation, Moire feature extraction, tilt estimation, and multi-angle phase unwrapping.
